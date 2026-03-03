@@ -1,0 +1,23 @@
+[2026-03-03] 项目分析结果：
+- 项目名称: dotneet-aica
+- GitHub URL: https://github.com/dotneet/aica
+- Fork URL: https://github.com/iflow-mcp/dotneet-aica
+- 项目类型: Node.js (使用bun构建)
+- MCP支持: 是，使用@modelcontextprotocol/sdk，支持stdio协议
+- 项目状态: 活跃维护，未过期
+- 主要功能: AI代码分析器，支持代码审查、AI代理、MCP服务器等
+- npm合规性: 合规，项目是实质性的开发工具，不包含非法或恶意内容
+
+步骤2完成：项目类型和特征分析完成
+
+步骤3完成：本地测试成功
+- 修改包名: @iflow-mcp/dotneet-aica
+- 修改bin: iflow-mcp-dotneet-aica -> dist/aica
+- 构建工具: bun
+- 构建命令: bun run build
+- 构建产物: dist/aica (可执行文件)
+- 本地测试命令: /app/auto-mcp-upload/data/14204/dist/aica mcp server
+- 本地测试环境变量: AICA_LLM_PROVIDER=openai, OPENAI_API_KEY=test, OPENAI_MODEL=gpt-4o
+- 测试结果: ✅ 成功，获取到1个工具
+  - 工具1: start_task - Execute a task with the agent
+  - 参数: prompt, maxIterations, verbose
